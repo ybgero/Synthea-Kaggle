@@ -1,0 +1,11 @@
+resource_type,count
+Observation,184447
+Encounter,46968
+Immunization,33965
+Procedure,21775
+Condition,18268
+MedicationRequest,13330
+DiagnosticReport,11702
+CarePlan,9256
+Patient,5000
+AllergyIntolerance,2027
